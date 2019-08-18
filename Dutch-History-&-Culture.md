@@ -5,6 +5,8 @@
 
 - [Amstel, Spiegel van de Stad](https://vimeo.com/274460486)
 - [Dutch Raid on the Medway - Philip Kolff](https://www.youtube.com/watch?v=3Zi3kYbVdWw)
+- [Netherlands during (tijdens) WW2 1940-45](https://www.youtube.com/watch?v=R_AbCgN6mXY)
+- [Canadian Veterans Celebrated in The Netherlands](https://www.youtube.com/watch?v=Kd1CGQ36tTU)
 
 ### Art
 
@@ -13,6 +15,9 @@
 # Short videos
 
 - [How the Netherlands Led a Food Revolution - Bloomberg](https://www.youtube.com/watch?v=5EkglVH6GM0)
+- [Crack Magazine | Destination: Amsterdam](https://www.youtube.com/watch?v=I8SOSrR-5Ro)
+- [Documentary The Rembrandt House Museum, Amsterdam](https://www.youtube.com/watch?v=hmcR4Iqzuio)
+- [Documentary The Rijksmuseum, Amsterdam](https://www.youtube.com/watch?v=6tktzLt5cg8)
 
 # Articles
 
