@@ -4,3 +4,12 @@
 # Documentaries
 
 - [Amstel, Spiegel van de Stad](https://vimeo.com/274460486)
+- [Dutch Raid on the Medway - Philip Kolff](https://www.youtube.com/watch?v=3Zi3kYbVdWw)
+
+### Art
+
+- [Vermeer: Master of Light](https://www.youtube.com/watch?v=DEior-0inxU)
+
+# Short videos
+
+- [How the Netherlands Led a Food Revolution - Bloomberg](https://www.youtube.com/watch?v=5EkglVH6GM0)
