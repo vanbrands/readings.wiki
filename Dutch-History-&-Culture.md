@@ -13,3 +13,13 @@
 # Short videos
 
 - [How the Netherlands Led a Food Revolution - Bloomberg](https://www.youtube.com/watch?v=5EkglVH6GM0)
+
+# Articles
+
+- [A Short History of Holland, Belgium and Luxembourg ](http://aero-comlab.stanford.edu/jameson/world_history/A_Short_History_of_Holland.pdf)
+- [The Dutch Golden Age and Globalization: History
+and Heritage, Legacies and Contestations](https://digitalcommons.macalester.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1491&context=macintl)
+- [Dutch. A linguistic history of Holland and
+Belgium](https://www.dbnl.org/tekst/dona001dutc02_01/dona001dutc02_01.pdf)
+- [The world’s first stock exchange: how the Amsterdam market for Dutch East India Company
+shares became a modern securities market, 1602-1700](https://pure.uva.nl/ws/files/1427391/85961_thesis.pdf)
