@@ -1,5 +1,6 @@
 - [Metro Archeology: Explore 700,000 Artifacts Uncovered in Dutch Canal Excavation](https://99percentinvisible.org/article/metro-archeology-explore-700000-artifacts-uncovered-in-dutch-canal-excavation/)
 - [Bijlmer (City of the Future, Part 1)](https://99percentinvisible.org/episode/bijlmer-city-future-part-1/)
+- [Memory of the Netherlands](https://www.geheugenvannederland.nl/en)
 
 # Documentaries
 
@@ -11,6 +12,9 @@
 ### Art
 
 - [Vermeer: Master of Light](https://www.youtube.com/watch?v=DEior-0inxU)
+- [Rembrandt: The power of his self portraits | National Gallery](https://www.youtube.com/watch?v=ENYeIydLtWI)
+- [The Real Rembrandt](https://www.youtube.com/watch?v=6yIPniAj0gw)
+- [The Habsburgs: Rarely Seen Masterpieces from Europe's Greatest Dynasty](https://www.youtube.com/watch?v=uAr_bK6_6hk)
 
 # Short videos
 
