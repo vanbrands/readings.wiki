@@ -1,0 +1,11 @@
+# Generic
+
+- [Introduction to gradient boosting on decision trees with Catboost](https://towardsdatascience.com/introduction-to-gradient-boosting-on-decision-trees-with-catboost-d511a9ccbd14)
+- [From Exploration to Production — Bridging the Deployment Gap for Deep Learning (Part 2)](https://towardsdatascience.com/from-exploration-to-production-bridging-the-deployment-gap-for-deep-learning-part-2-9e33cc8dfe5e)
+
+# Random
+- [The Algorithm That Ties Together Google Maps and InfluxData’s Giraffe](https://medium.com/@dganais/one-of-the-best-parts-about-being-a-developer-advocate-is-being-able-to-share-the-developers-work-892b705b5888)
+
+# Viz
+
+- [Land of the “Super Founders“— A Data-Driven Approach to Uncover the Secrets of Billion Dollar Startups](https://medium.com/@alitamaseb/land-of-the-super-founders-a-data-driven-approach-to-uncover-the-secrets-of-billion-dollar-a69ebe3f0f45)
