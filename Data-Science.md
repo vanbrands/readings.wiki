@@ -9,3 +9,8 @@
 # Viz
 
 - [Land of the “Super Founders“— A Data-Driven Approach to Uncover the Secrets of Billion Dollar Startups](https://medium.com/@alitamaseb/land-of-the-super-founders-a-data-driven-approach-to-uncover-the-secrets-of-billion-dollar-a69ebe3f0f45)
+
+## Kubernetes
+
+- [Introduction to the Pipelines SDK - Kubeflow](https://www.kubeflow.org/docs/pipelines/sdk/sdk-overview/)
+- [How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)
