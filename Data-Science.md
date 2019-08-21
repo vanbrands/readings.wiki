@@ -14,3 +14,7 @@
 
 - [Introduction to the Pipelines SDK - Kubeflow](https://www.kubeflow.org/docs/pipelines/sdk/sdk-overview/)
 - [How to create and deploy a Kubeflow Machine Learning Pipeline (Part 1)](https://towardsdatascience.com/how-to-create-and-deploy-a-kubeflow-machine-learning-pipeline-part-1-efea7a4b650f)
+- [How to deploy Jupyter notebooks as components of a Kubeflow ML pipeline (Part 2)](https://towardsdatascience.com/how-to-deploy-jupyter-notebooks-as-components-of-a-kubeflow-ml-pipeline-part-2-b1df77f4e5b3)
+- [Simplifying Kubernetes with Docker Compose and Friends](https://blog.docker.com/2018/12/simplifying-kubernetes-with-docker-compose-and-friends/)
+- [Amazon EKS Workshop](https://eksworkshop.com/)
+- [Enable AWS Elastic Container Registry custom domain and anonymous access over private network](https://itnext.io/enable-aws-elastic-container-registry-custom-domain-and-anonymous-access-over-private-network-123d07663709)
